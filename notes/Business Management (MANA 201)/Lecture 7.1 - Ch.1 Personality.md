@@ -45,7 +45,7 @@
 - Conscientiousness 
 - Extraversion 
 - Agreeableness 
-- Neuroticism (Emotional Stability)
+- Neuroticism (Emotional Stability)h
 
 ### “The BIG 5” and Work Outcomes
 
